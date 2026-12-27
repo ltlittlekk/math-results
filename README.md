@@ -1,0 +1,25 @@
+# 数学成果声明 · Mathematical results
+
+这里登记 [@ltlittlekk](https://github.com/ltlittlekk) 已有公开证据的数学成果。每项声明列出结论的适用范围、独立核查入口和历次更正。
+
+This register documents mathematical results attributed to [@ltlittlekk](https://github.com/ltlittlekk). Each entry states the precise claim, links to public evidence and records any corrections.
+
+## 成果目录 · Results
+
+| 编号 · ID | 问题 · Problem | 结论 · Outcome | 核验日期 · UTC |
+| --- | --- | --- | --- |
+| [MR-0001](results/MR-0001/README.md) | Bugeaud 10.61 · Pisot 数与 Cantor 集上的轨道 / Pisot orbits on Cantor sets | Goldbach 已验收整题反驳 / Verified refutation | 2026-12-27 |
+
+**MR-0001**　存在大于 2 的 Pisot 数 $\alpha$ 和相应 Cantor 集中的一点 $\xi$，使 $(\xi\alpha^n)_{n\ge 1}$ 模一均匀分布。
+
+For some Pisot number $\alpha>2$ and some point $\xi$ of the corresponding Cantor set, $(\xi\alpha^n)_{n\ge 1}$ is uniformly distributed modulo one.
+
+[完整声明与证据 · Statement and evidence](results/MR-0001/README.md) · [Goldbach](https://www.goldbach.tech/problems/book-problems/api/task?lemma=L-book-problems-book-152-problem-10-61) · [Lean 4](https://github.com/CGandGameEngineLearner/goldbach-proofs/commit/54162174da76d7c8eb5545c8cae47d3e819a8598)
+
+## 引用与维护 · Citation and maintenance
+
+引用时请写明编号及版本标签，例如 `MR-0001-v1`。编号保持不变，更正记录随条目保存。平台验收仅指所链接的形式化命题。本库不主张全球优先权或论文发表。
+
+Cite the ID and version tag, for example `MR-0001-v1`. IDs remain stable across revisions. Platform verification applies to the linked formal statement. This register makes no claim of worldwide priority or journal publication.
+
+[登记模板与更正规则 · Template and corrections](TEMPLATE.md) · [本地检查 · Local checks](tools/check.py) · `python tools/check.py`

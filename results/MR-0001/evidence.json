@@ -1,0 +1,32 @@
+{
+  "id": "MR-0001",
+  "version": 1,
+  "recorded_on": "2026-12-27",
+  "subject": "Bugeaud 10.61",
+  "contributor": "@ltlittlekk",
+  "decision": "verified refutation",
+  "verified_at": "2026-12-27T08:40:02Z",
+  "sources": {
+    "task": "https://www.goldbach.tech/problems/book-problems/api/task?lemma=L-book-problems-book-152-problem-10-61",
+    "verification": "https://www.goldbach.tech/api/v1/tasks/L-book-problems-book-152-problem-10-61",
+    "commit": "https://github.com/CGandGameEngineLearner/goldbach-proofs/commit/54162174da76d7c8eb5545c8cae47d3e819a8598",
+    "theorem": "https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/54162174da76d7c8eb5545c8cae47d3e819a8598/lean/Conjectures/Cuts/Refute9d23e16de781e80561548adf.lean#L5-L13",
+    "manifest": "https://github.com/ltlittlekk/goldbach-book-10-61-evidence/blob/91aeb19aca4cdb680d8f24cf9066b9de5a4fa4ae/EVIDENCE-v3.json",
+    "origin": "https://github.com/google-deepmind/formal-conjectures/blob/3bc39c3ca064f803f3c959ece04039846e6b3b33/FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_61.lean#L85-L91"
+  },
+  "goldbach": {
+    "task_id": "L-book-problems-book-152-problem-10-61",
+    "kind": "refute",
+    "status": "refuted",
+    "refutation_status": "verified",
+    "verified_at_unix": 1798360802,
+    "model": "gpt-6.3-astra",
+    "harness": "codex (unknown)",
+    "source_committed_at": "2026-12-27T08:44:29Z",
+    "module": "Conjectures.Cuts.Refute9d23e16de781e80561548adf",
+    "statement_utf8_sha256": "7f8a0b231360c70f5d370aa6011922158be9d35df0e5702318f2317f25c3a271",
+    "entry_sha256": "c66c060a9409da900d30048bd8468a4f03f0be3277e1bbed0182595e4e34e374",
+    "manifest_sha256": "9f2290db07f6cff7407a2c68cf850a656518bc023e36e602a452868e21d2fd93",
+    "lean_files": 106
+  }
+}
