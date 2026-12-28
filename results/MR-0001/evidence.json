@@ -1,6 +1,6 @@
 {
   "id": "MR-0001",
-  "version": 1,
+  "version": 2,
   "recorded_on": "2026-12-27",
   "subject": "Bugeaud 10.61",
   "contributor": "@ltlittlekk",
@@ -12,7 +12,14 @@
     "commit": "https://github.com/CGandGameEngineLearner/goldbach-proofs/commit/54162174da76d7c8eb5545c8cae47d3e819a8598",
     "theorem": "https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/54162174da76d7c8eb5545c8cae47d3e819a8598/lean/Conjectures/Cuts/Refute9d23e16de781e80561548adf.lean#L5-L13",
     "manifest": "https://github.com/ltlittlekk/goldbach-book-10-61-evidence/blob/91aeb19aca4cdb680d8f24cf9066b9de5a4fa4ae/EVIDENCE-v3.json",
-    "origin": "https://github.com/google-deepmind/formal-conjectures/blob/3bc39c3ca064f803f3c959ece04039846e6b3b33/FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_61.lean#L85-L91"
+    "origin": "https://github.com/google-deepmind/formal-conjectures/blob/3bc39c3ca064f803f3c959ece04039846e6b3b33/FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_61.lean#L85-L91",
+    "manuscript_manifest": "https://github.com/ltlittlekk/goldbach-book-10-61-evidence/blob/01baf67f97d6fab96a307727235969e17954a547/EVIDENCE-v1.json",
+    "originals": "https://github.com/ltlittlekk/goldbach-book-10-61-evidence/blob/2e2f71b229980e3a561afce926bfb8ff20dd172d/manuscripts/README.md",
+    "davis_statement": "https://github.com/1337isnot1337/solved-conjectures/issues/3153#issuecomment-8121765473",
+    "davis_pr": "https://github.com/1337isnot1337/solved-conjectures/pull/3409",
+    "davis_sources": "https://github.com/1337isnot1337/solved-conjectures/blob/131e3caefbca8f15fecb9089609c9582b7f8ab48/results/mendes-france-pisot-cantor/SOURCES.md#L19-L31",
+    "davis_result": "https://github.com/1337isnot1337/solved-conjectures/blob/131e3caefbca8f15fecb9089609c9582b7f8ab48/results/mendes-france-pisot-cantor/README.md#L31",
+    "preprint": "https://hexagonmath.org/abs/2612.09213v1"
   },
   "goldbach": {
     "task_id": "L-book-problems-book-152-problem-10-61",
@@ -28,5 +35,233 @@
     "entry_sha256": "c66c060a9409da900d30048bd8468a4f03f0be3277e1bbed0182595e4e34e374",
     "manifest_sha256": "9f2290db07f6cff7407a2c68cf850a656518bc023e36e602a452868e21d2fd93",
     "lean_files": 106
+  },
+  "updated_on": "2026-12-28",
+  "preprint": {
+    "author": "Jiale He",
+    "title": "Uniformly distributed power sequences from quadratic Pisot Cantor sets",
+    "identifier": "hexagon:2612.09213v1",
+    "created_at": "2026-12-27T09:48:57Z",
+    "published_at": "2026-12-27T10:08:31.848Z",
+    "metadata": "https://hexagonmath.org/api/v1/works/2612.09213v1",
+    "tex_sha256": "67c6354cbfc00d35c060d51a71d720aae85ea40f0efe5e56fb2835350e5ffab5",
+    "pdf_sha256": "41978c412ff359ba226efe698da4c5cd135b6701a315e2476ca9b640b581f7ea"
+  },
+  "attribution": {
+    "recorded_on": "2026-12-28",
+    "issue": "https://github.com/1337isnot1337/solved-conjectures/issues/3153",
+    "merge_commit": "131e3caefbca8f15fecb9089609c9582b7f8ab48",
+    "merged_at": "2026-12-27T13:53:55Z",
+    "files": [
+      {
+        "role": "manifest",
+        "url": "https://raw.githubusercontent.com/ltlittlekk/goldbach-book-10-61-evidence/01baf67f97d6fab96a307727235969e17954a547/EVIDENCE-v1.json",
+        "bytes": 684,
+        "sha256": "d9f28f4cfde48e26d70ca2ecd801f7ed767973c6e7407c2453f171663523f713"
+      },
+      {
+        "role": "manuscript-001",
+        "url": "https://raw.githubusercontent.com/ltlittlekk/goldbach-book-10-61-evidence/2e2f71b229980e3a561afce926bfb8ff20dd172d/manuscripts/General22.md",
+        "bytes": 11456,
+        "sha256": "6b436a16bba31fc4a6f84c037a47318c560af52b9e5a17f90a520b2333a81ea1"
+      },
+      {
+        "role": "manuscript-002",
+        "url": "https://raw.githubusercontent.com/ltlittlekk/goldbach-book-10-61-evidence/2e2f71b229980e3a561afce926bfb8ff20dd172d/manuscripts/Coupling22.md",
+        "bytes": 28896,
+        "sha256": "426586addc7c9eeff0b57f476b1230dbaea8dd722fd0fbf217356e9df16535df"
+      },
+      {
+        "role": "manuscript-003",
+        "url": "https://raw.githubusercontent.com/ltlittlekk/goldbach-book-10-61-evidence/2e2f71b229980e3a561afce926bfb8ff20dd172d/manuscripts/Review22.md",
+        "bytes": 8094,
+        "sha256": "144cad3f4da470fab2e63ab1aa5b96b535ed7be761159ba326369ba23fbecdc1"
+      },
+      {
+        "role": "davis-result",
+        "url": "https://raw.githubusercontent.com/1337isnot1337/solved-conjectures/131e3caefbca8f15fecb9089609c9582b7f8ab48/results/mendes-france-pisot-cantor/README.md",
+        "bytes": 4346,
+        "sha256": "af39b118256f95890ec650151fe2e65de534f0a13a57e6c13869a7282efdccab"
+      },
+      {
+        "role": "davis-sources",
+        "url": "https://raw.githubusercontent.com/1337isnot1337/solved-conjectures/131e3caefbca8f15fecb9089609c9582b7f8ab48/results/mendes-france-pisot-cantor/SOURCES.md",
+        "bytes": 10633,
+        "sha256": "0942076de806ab9f5544969ac44a78346c1ca79103a50d5268105fe58b295127"
+      }
+    ],
+    "github_bodies": [
+      {
+        "role": "statement",
+        "url": "https://api.github.com/repos/1337isnot1337/solved-conjectures/issues/comments/8121765473",
+        "login": "1337isnot1337",
+        "created_at": "2026-12-27T13:44:09Z",
+        "updated_at": "2026-12-27T18:46:45Z",
+        "body_sha256": "c40a787b18a3dd94496e29afb49958197c29594e203e5922ad981f356e6e0095"
+      },
+      {
+        "role": "correction",
+        "url": "https://api.github.com/repos/1337isnot1337/solved-conjectures/pulls/3409",
+        "login": "1337isnot1337",
+        "created_at": "2026-12-27T13:48:24Z",
+        "updated_at": "2026-12-27T13:53:57Z",
+        "body_sha256": "8ef7dcbe0d7d43dd35c94dacf374516c3fefbaf5ec73410293eca00b18ac695d"
+      },
+      {
+        "role": "reply",
+        "url": "https://api.github.com/repos/1337isnot1337/solved-conjectures/issues/comments/8137097792",
+        "login": "ltlittlekk",
+        "created_at": "2026-12-28T02:46:38Z",
+        "updated_at": "2026-12-28T02:46:38Z",
+        "body_sha256": "c632e7b4521d62613220a5472d72404ce8b95654d7d7e5050ce9685c5ba6c272"
+      }
+    ],
+    "timeline": "TIMELINE.md",
+    "events": [
+      {
+        "at": "2026-12-27T02:53:24Z",
+        "event": "manifest_commit",
+        "source": "https://github.com/ltlittlekk/goldbach-book-10-61-evidence/commit/01baf67f97d6fab96a307727235969e17954a547"
+      },
+      {
+        "at": "2026-12-27T02:53:48Z",
+        "event": "manifest_push",
+        "source": "https://github.com/ltlittlekk/goldbach-book-10-61-evidence/blob/01baf67f97d6fab96a307727235969e17954a547/EVIDENCE-v1.json",
+        "activity_id": "56884559638"
+      },
+      {
+        "at": "2026-12-27T06:33:22Z",
+        "event": "issue_opened",
+        "source": "https://github.com/1337isnot1337/solved-conjectures/issues/3153"
+      },
+      {
+        "at": "2026-12-27T06:45:44Z",
+        "event": "cubic_draft_commit",
+        "source": "https://github.com/1337isnot1337/solved-conjectures/commit/28e9f05eb06fd51b41ac1d9174141e5b8017a011"
+      },
+      {
+        "at": "2026-12-27T06:46:18Z",
+        "event": "cubic_draft_linked",
+        "source": "https://github.com/1337isnot1337/solved-conjectures/issues/3153#issuecomment-8114150314"
+      },
+      {
+        "at": "2026-12-27T06:53:05Z",
+        "event": "cubic_internal_review",
+        "source": "https://github.com/1337isnot1337/solved-conjectures/issues/3153#issuecomment-8114261980"
+      },
+      {
+        "at": "2026-12-27T06:55:34Z",
+        "event": "cubic_pr_opened",
+        "source": "https://github.com/1337isnot1337/solved-conjectures/pull/3166"
+      },
+      {
+        "at": "2026-12-27T07:00:15Z",
+        "event": "cubic_merge_commit",
+        "source": "https://github.com/1337isnot1337/solved-conjectures/commit/f4823b379b38478542517884541b4f6407f671ba"
+      },
+      {
+        "at": "2026-12-27T07:00:16Z",
+        "event": "cubic_pr_merged",
+        "source": "https://github.com/1337isnot1337/solved-conjectures/pull/3166"
+      },
+      {
+        "at": "2026-12-27T07:11:19Z",
+        "event": "cubic_site_report",
+        "source": "https://github.com/1337isnot1337/solved-conjectures/issues/3153#issuecomment-8114566972"
+      },
+      {
+        "at": "2026-12-27T07:41:25Z",
+        "event": "lean_manifest_v2",
+        "source": "https://github.com/ltlittlekk/goldbach-book-10-61-evidence/blob/ce2efce77d291c02fdb6b64b0764885ce944ed07/EVIDENCE-v2.json",
+        "activity_id": "56915544888"
+      },
+      {
+        "at": "2026-12-27T08:02:06Z",
+        "event": "lean_manifest_v3",
+        "source": "https://github.com/ltlittlekk/goldbach-book-10-61-evidence/blob/91aeb19aca4cdb680d8f24cf9066b9de5a4fa4ae/EVIDENCE-v3.json",
+        "activity_id": "56917794647"
+      },
+      {
+        "at": "2026-12-27T08:40:02Z",
+        "event": "goldbach_verified",
+        "source": "https://www.goldbach.tech/api/v1/tasks/L-book-problems-book-152-problem-10-61"
+      },
+      {
+        "at": "2026-12-27T08:44:29Z",
+        "event": "goldbach_commit",
+        "source": "https://github.com/CGandGameEngineLearner/goldbach-proofs/commit/54162174da76d7c8eb5545c8cae47d3e819a8598"
+      },
+      {
+        "at": "2026-12-27T08:58:57Z",
+        "event": "register_first_push",
+        "source": "https://github.com/ltlittlekk/math-results/tree/MR-0001-v1",
+        "activity_id": "56924147356"
+      },
+      {
+        "at": "2026-12-27T09:07:39Z",
+        "event": "manuscripts_commit",
+        "source": "https://github.com/ltlittlekk/goldbach-book-10-61-evidence/commit/2e2f71b229980e3a561afce926bfb8ff20dd172d"
+      },
+      {
+        "at": "2026-12-27T09:07:45Z",
+        "event": "manuscripts_push",
+        "source": "https://github.com/ltlittlekk/goldbach-book-10-61-evidence/blob/2e2f71b229980e3a561afce926bfb8ff20dd172d/manuscripts/README.md",
+        "activity_id": "56925191242"
+      },
+      {
+        "at": "2026-12-27T09:48:57Z",
+        "event": "hexagon_v1_created",
+        "source": "https://hexagonmath.org/api/v1/works/2612.09213v1"
+      },
+      {
+        "at": "2026-12-27T10:08:31.848Z",
+        "event": "hexagon_v1_published",
+        "source": "https://hexagonmath.org/abs/2612.09213v1"
+      },
+      {
+        "at": "2026-12-27T13:43:45Z",
+        "event": "research_attribution_commit",
+        "source": "https://github.com/1337isnot1337/solved-conjectures/commit/d37f387d026f468d493b84308ae72f3a6e307921"
+      },
+      {
+        "at": "2026-12-27T13:44:09Z",
+        "event": "davis_comment",
+        "source": "https://github.com/1337isnot1337/solved-conjectures/issues/3153#issuecomment-8121765473"
+      },
+      {
+        "at": "2026-12-27T13:48:24Z",
+        "event": "correction_pr_opened",
+        "source": "https://github.com/1337isnot1337/solved-conjectures/pull/3409"
+      },
+      {
+        "at": "2026-12-27T13:53:54Z",
+        "event": "correction_commit",
+        "source": "https://github.com/1337isnot1337/solved-conjectures/commit/131e3caefbca8f15fecb9089609c9582b7f8ab48"
+      },
+      {
+        "at": "2026-12-27T13:53:55Z",
+        "event": "correction_pr_merged",
+        "source": "https://github.com/1337isnot1337/solved-conjectures/pull/3409"
+      },
+      {
+        "at": "2026-12-27T14:04:25Z",
+        "event": "corrected_site_deployed",
+        "source": "https://github.com/1337isnot1337/1337isnot1337.github.io/actions/runs/52119546842"
+      },
+      {
+        "at": "2026-12-27T18:46:45Z",
+        "event": "davis_comment_updated",
+        "source": "https://github.com/1337isnot1337/solved-conjectures/issues/3153#issuecomment-8121765473"
+      },
+      {
+        "at": "2026-12-28T02:46:38Z",
+        "event": "he_reply",
+        "source": "https://github.com/1337isnot1337/solved-conjectures/issues/3153#issuecomment-8137097792"
+      }
+    ],
+    "activity_feeds": [
+      "https://api.github.com/repos/ltlittlekk/goldbach-book-10-61-evidence/activity?per_page=100",
+      "https://api.github.com/repos/ltlittlekk/math-results/activity?per_page=100"
+    ]
   }
 }

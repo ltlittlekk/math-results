@@ -1,6 +1,6 @@
 # MR-0001 · Bugeaud 10.61
 
-[返回目录 · Index](../../README.md) · [核验数据 · Evidence data](evidence.json) · `MR-0001-v1`
+[返回目录 · Index](../../README.md) · [手稿归属与时间线 · Attribution and timeline](TIMELINE.md) · [核验数据 · Evidence data](evidence.json) · `MR-0001-v2`
 
 **Goldbach 已验收整题反驳 · Verified refutation** ·
 2026-12-27 08:40:02 UTC · [@ltlittlekk](https://github.com/ltlittlekk) · Lean 4
@@ -45,6 +45,22 @@ Here $\operatorname{frac}(x)$ denotes the fractional part. The result is existen
 
 The source commit is dated 08:44:29 UTC. The earlier verification time comes from Goldbach. The file comparison establishes version identity. Goldbach records the formal verdict. See the [local checks](../../TEMPLATE.md) for reproduction.
 
+## 手稿归属 · Manuscript attribution
+
+Cinna Davis 在 [Issue #3153 的归属更新](https://github.com/1337isnot1337/solved-conjectures/issues/3153#issuecomment-8121765473) 中确认，Jiale He（ltlittlekk） 后来公开的[三份二次反例手稿](https://github.com/ltlittlekk/goldbach-book-10-61-evidence/blob/2e2f71b229980e3a561afce926bfb8ff20dd172d/manuscripts/README.md)与先前的[首版 SHA-256 摘要](https://github.com/ltlittlekk/goldbach-book-10-61-evidence/blob/01baf67f97d6fab96a307727235969e17954a547/EVIDENCE-v1.json)全部匹配。二次手稿留证在先。Davis 与 OpenAI Codex 独立完成了三次构造，并先公开了完整草稿。
+
+[PR #3409](https://github.com/1337isnot1337/solved-conjectures/pull/3409) 将这项更正写入[成果页](https://github.com/1337isnot1337/solved-conjectures/blob/131e3caefbca8f15fecb9089609c9582b7f8ab48/results/mendes-france-pisot-cantor/README.md#L31)和[来源对照](https://github.com/1337isnot1337/solved-conjectures/blob/131e3caefbca8f15fecb9089609c9582b7f8ab48/results/mendes-france-pisot-cantor/SOURCES.md#L19-L31)。参见[原文、完整时间线及三份摘要](TIMELINE.md)。
+
+Cinna Davis verified all three digests and credited the earlier quadratic manuscripts. Davis and OpenAI Codex independently developed a cubic construction and made their argument readable before the quadratic manuscripts were released. The [timeline](TIMELINE.md) distinguishes the digest announcement, release of the texts and formal verification.
+
+## 预印本 · Preprint
+
+Jiale He. [*Uniformly distributed power sequences from quadratic Pisot Cantor sets*](https://hexagonmath.org/abs/2612.09213v1). Hexagon 2612.09213v1, 27 December 2026.
+
+论文披露了 OpenAI Codex 的参与。附录的显式界及 Pell 指数 4096 的例子另行以 Lean 核对，超出上述平台验收范围。Hexagon 公开的是预印本。
+
+The preprint discloses the role of OpenAI Codex. The explicit bound and the example with Pell exponent 4096 were checked separately in Lean. The Goldbach verdict covers the refutation of the original universal assertion.
+
 ## 问题出处 · Provenance
 
 - Michel Mendès France, *Nombres normaux. Applications aux fonctions pseudo-aléatoires*, Journal d’Analyse Mathématique **20** (1967), 1–56, Problème 1, p. 41.
@@ -53,6 +69,7 @@ The source commit is dated 08:44:29 UTC. The earlier verification time comes fro
 
 ## 版本与更正 · Revision history
 
-- 2026-12-27 · `MR-0001-v1` · 首次登记。Initial record.
+- 2026-12-28 · `MR-0001-v2` · 补录 Davis 的归属更正、原稿比对、预印本与时间线。原题结论及验收范围不变。Added attribution, manuscript checks, preprint and chronology. The claim and verification scope are unchanged.
+- 2026-12-27 · [`MR-0001-v1`](https://github.com/ltlittlekk/math-results/tree/MR-0001-v1) · 首次登记。Initial record.
 
-本条不主张全球优先权或论文发表。This entry makes no claim of worldwide priority or journal publication.
+本条不主张全球优先权或期刊发表。This entry makes no claim of worldwide priority or journal publication.

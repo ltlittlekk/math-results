@@ -72,3 +72,7 @@ python tools/check.py --compare MR-0001 path/to/goldbach-proofs path/to/EVIDENCE
 
 这个命令核对清单、主文件及同名目录下全部 Lean 文件的大小与摘要。它不运行 Lean。
 This checks the manifest, entry file and all Lean files in the matching module directory by size and digest. It does not run Lean.
+
+若登记了[手稿归属](results/MR-0001/TIMELINE.md)，默认检查还会比对时间表和原稿摘要表。安装 curl 后，用 `python tools/check.py --attribution` 联网读取公开的 GitHub 文件、评论及 PR 正文。检查无需登录。评论可编辑，后续变更应对照当时合并的文件查明。
+
+For entries with [attribution evidence](results/MR-0001/TIMELINE.md), the offline check also compares the timeline and digest table with the data file. Use `python tools/check.py --attribution` with curl to compare public files, comments and the PR body without authentication. If a live body changes, consult the pinned files at the merge revision.
