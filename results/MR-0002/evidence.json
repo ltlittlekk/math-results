@@ -1,0 +1,35 @@
+{
+  "id": "MR-0002",
+  "version": 1,
+  "recorded_on": "2026-12-30",
+  "subject": "Triangle log saving CP01 · Unfiltered compensation ratio",
+  "contributor": "@ltlittlekk",
+  "decision": "Independent local Lean 4 proof only. Goldbach verified the solution by @sariabell. No submission or platform credit for @ltlittlekk.",
+  "sources": {
+    "statement": "https://www.goldbach.tech/api/v1/tasks/L-triangle-log-saving-cp01",
+    "commit": "https://github.com/CGandGameEngineLearner/goldbach-proofs/commit/095edec4bafccc5148cb04ff12359f3947b6bc9d",
+    "accepted_entry": "https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/095edec4bafccc5148cb04ff12359f3947b6bc9d/lean/Conjectures/TriangleLogSaving/Cp01.lean"
+  },
+  "public_verification": {
+    "task": "L-triangle-log-saving-cp01",
+    "contributor": "@sariabell",
+    "verified_at_utc": "2026-12-30T20:39:44Z",
+    "statement_utf8_sha256": "72cbb277ad3b5beaef5fbc399e7bfe2403aeafb1a6deb8e3c143179c1cc82a6d",
+    "accepted_entry_sha256": "d39a29744c528ba442725e0c70b216490871955d9f4b00014a39e5e802e242fb"
+  },
+  "local_record": {
+    "authorship": "Jiale He (@ltlittlekk), with OpenAI Codex",
+    "submitted": false,
+    "hand_proof_recorded_at_utc": "2026-12-30T20:19:34Z",
+    "six_modules_recorded_at_utc": "2026-12-30T20:39:36Z",
+    "integrated_check_at_utc": "2026-12-30T22:05:25Z",
+    "clean_build_finished_at_utc": "2026-12-30T22:21:57Z",
+    "proof_note_sha256": "ebb07d3a217e7743f36507b7a42ba9aef13f8d2c4669bc5dc35a227264b8b42c",
+    "lean_entry_sha256": "10f55c566f589744040b905132d0ee3e26f3286b9b7a328ed6761b09a8c2d64c",
+    "lean_source_count": 19,
+    "lean_manifest_sha256": "5ac293c22e089cd06555f680fa3c6bf548027c52f898771a9686ccb1e06fb222",
+    "manifest_format": "Sort paths relative to lean/ by ASCII, using slash separators. For each file concatenate the lowercase SHA-256 of its bytes, two spaces, its path and LF. Hash this UTF-8 list with SHA-256.",
+    "lean": "4.36.0",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+  }
+}

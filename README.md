@@ -9,6 +9,7 @@ This register documents mathematical results attributed to [@ltlittlekk](https:/
 | 编号 · ID | 问题 · Problem | 结论 · Outcome | 核验日期 · UTC |
 | --- | --- | --- | --- |
 | [MR-0001](results/MR-0001/README.md) | Bugeaud 10.61 · Pisot 数与 Cantor 集上的轨道 / Pisot orbits on Cantor sets | Goldbach 已验收整题反驳 / Verified refutation | 2026-12-27 |
+| [MR-0002](results/MR-0002/README.md) | CP01 · 补偿比 / Compensation ratio | @ltlittlekk 本地 Lean 证明，Goldbach 验收归 @sariabell / Local proof only, platform credit to @sariabell | 2026-12-30 |
 
 **MR-0001**　存在大于 2 的 Pisot 数 $\alpha$ 和相应 Cantor 集中的一点 $\xi$，使 $(\xi\alpha^n)_{n\ge 1}$ 模一均匀分布。
 
