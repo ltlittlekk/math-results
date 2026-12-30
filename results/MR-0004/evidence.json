@@ -1,0 +1,63 @@
+{
+  "id": "MR-0004",
+  "version": 1,
+  "recorded_on": "2026-12-30",
+  "subject": "GW05 · Distance reconstruction for two 645-point sets and 215 single-point moves",
+  "contributor": "@ltlittlekk",
+  "decision": "Goldbach verified the proof of GW05 and settled 221 points.",
+  "verified_at": "2026-12-30T23:08:11Z",
+  "sources": {
+    "task": "https://www.goldbach.tech/problems/triangle-log-saving/api/task?lemma=L-triangle-log-saving-gw05",
+    "verification": "https://www.goldbach.tech/api/v1/tasks/L-triangle-log-saving-gw05",
+    "commit": "https://github.com/CGandGameEngineLearner/goldbach-proofs/commit/90472829a31b8534afaac5fa089803c0ca111784",
+    "entry": "https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/90472829a31b8534afaac5fa089803c0ca111784/lean/Conjectures/TriangleLogSaving/Gw05.lean",
+    "helpers": "https://github.com/CGandGameEngineLearner/goldbach-proofs/tree/90472829a31b8534afaac5fa089803c0ca111784/lean/Conjectures/TriangleLogSaving/Gw05"
+  },
+  "public_verification": {
+    "task": "L-triangle-log-saving-gw05",
+    "contributor": "@ltlittlekk",
+    "statement_author": "@Amaori",
+    "verified_at_utc": "2026-12-30T23:08:11Z",
+    "source_committed_at": "2026-12-30T23:09:46Z",
+    "model": "gpt-6",
+    "harness": "codex",
+    "module": "Conjectures.TriangleLogSaving.Gw05",
+    "statement_utf8_sha256": "5857ac6e008feb44ffc49eaca74eb769420b9c279f0d9d5a78002b1467144bd8",
+    "accepted_entry_sha256": "6aa5b2121dfc792582b275fbbdce96853d262e294fcc478c6003a0ce1dcfa1c0",
+    "settled_points": 221,
+    "source_commit": "90472829a31b8534afaac5fa089803c0ca111784"
+  },
+  "rating_at_publication": {
+    "date_utc": "2026-12-30",
+    "global_api": {
+      "rarity": "UR",
+      "power": 67,
+      "live_rarity": "UR",
+      "live_power": 67,
+      "projected": false,
+      "dims": {
+        "M": 61,
+        "L": 33,
+        "I": 74,
+        "E": 100,
+        "T": 78
+      },
+      "rule_version": "v1.1-calibrated-five-dimensions"
+    },
+    "desk_api": {
+      "rarity": "SSR",
+      "power": 65,
+      "live_rarity": "SSR",
+      "live_power": 65,
+      "projected": false,
+      "dims": {
+        "M": 61,
+        "L": 33,
+        "I": 65,
+        "E": 100,
+        "T": 78
+      },
+      "rule_version": "v1.1-calibrated-five-dimensions"
+    }
+  }
+}
