@@ -1,0 +1,69 @@
+{
+  "id": "MR-0003",
+  "version": 1,
+  "recorded_on": "2026-12-30",
+  "subject": "Triangle log saving LC10 · Global Boolean cost of common-prime tests under recoding",
+  "contributor": "@ltlittlekk",
+  "decision": "Goldbach verified the proof of LC10 and settled 216 points.",
+  "verified_at": "2026-12-30T23:01:24Z",
+  "sources": {
+    "task": "https://www.goldbach.tech/problems/triangle-log-saving/api/task?lemma=L-triangle-log-saving-lc10",
+    "verification": "https://www.goldbach.tech/api/v1/tasks/L-triangle-log-saving-lc10",
+    "commit": "https://github.com/CGandGameEngineLearner/goldbach-proofs/commit/86c8a27edfc267c7e19d212f1e88bcdfb42f6862",
+    "entry": "https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/86c8a27edfc267c7e19d212f1e88bcdfb42f6862/lean/Conjectures/TriangleLogSaving/Lc10.lean",
+    "helpers": "https://github.com/CGandGameEngineLearner/goldbach-proofs/tree/86c8a27edfc267c7e19d212f1e88bcdfb42f6862/lean/Conjectures/TriangleLogSaving/Lc10"
+  },
+  "public_verification": {
+    "task": "L-triangle-log-saving-lc10",
+    "contributor": "@ltlittlekk",
+    "statement_author": "@Amaori",
+    "verified_at_utc": "2026-12-30T23:01:24Z",
+    "source_committed_at": "2026-12-30T23:01:50Z",
+    "model": "gpt-6",
+    "harness": "codex",
+    "module": "Conjectures.TriangleLogSaving.Lc10",
+    "statement_utf8_sha256": "794ae7b71d44ac387e89c86e84f17388372e1200b8568773ec42ebd7c3ac6c85",
+    "accepted_entry_sha256": "ad2bc490386992926b7f1717d8ca36161b825f817da19c48c98ecafdef48293f",
+    "settled_points": 216,
+    "source_commit": "86c8a27edfc267c7e19d212f1e88bcdfb42f6862"
+  },
+  "rating_at_publication": {
+    "date_utc": "2026-12-30",
+    "global_api": {
+      "rarity": "UR",
+      "power": 67,
+      "live_rarity": "UR",
+      "live_power": 67,
+      "projected": false,
+      "dims": {
+        "M": 60,
+        "L": 33,
+        "I": 74,
+        "E": 100,
+        "T": 79
+      },
+      "rule_version": "v1.1-calibrated-five-dimensions"
+    },
+    "desk_api": {
+      "rarity": "SSR",
+      "power": 65,
+      "live_rarity": "SSR",
+      "live_power": 65,
+      "projected": false,
+      "dims": {
+        "M": 60,
+        "L": 33,
+        "I": 65,
+        "E": 100,
+        "T": 79
+      },
+      "rule_version": "v1.1-calibrated-five-dimensions"
+    }
+  },
+  "bounds": {
+    "original_cost_strictly_greater_than": "900000000000000000000000000000000000000",
+    "recoded_cost_at_most": 419747,
+    "recoded_domain": "arbitrary finite dimension",
+    "booleanity": "entire Boolean cube"
+  }
+}
