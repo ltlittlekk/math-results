@@ -1,6 +1,6 @@
 # MR-0005 · 深开域上的忠实求值 / Faithful evaluation on deep open chambers
 
-[成果目录 · Register](../../README.md) · [核验数据 · Evidence](evidence.json) · MR-0005-v3 · [初版记录 / Original entry](https://github.com/ltlittlekk/math-results/tree/MR-0005-v1/results/MR-0005)
+[成果目录 · Register](../../README.md) · [核验数据 · Evidence](evidence.json) · MR-0005-v4 · [初版记录 / Original entry](https://github.com/ltlittlekk/math-results/tree/MR-0005-v1/results/MR-0005)
 
 ## 成果声明
 
@@ -34,7 +34,7 @@ The bound on each summand has geometric rate $B\exp(L-t)$, so $qB\exp(L-t)<1$ co
 
 **Jiale He（贺家乐） · Yihan Yu（余亦寒）**
 
-[Hexagon 2612.13498v1](https://hexagonmath.org/abs/2612.13498v1) · [正式 PDF](https://hexagonmath.org/pdf/2612.13498v1) · [公开源码包](https://hexagonmath.org/src/2612.13498v1) · [BibTeX](paper/citation.bib)
+[Hexagon 2612.13498v1](https://hexagonmath.org/abs/2612.13498v1) · [正式 PDF](https://hexagonmath.org/pdf/2612.13498v1) · [GitHub 存档 PDF](paper/2612.13498v1.pdf) · [公开源码包](https://hexagonmath.org/src/2612.13498v1) · [BibTeX](paper/citation.bib)
 
 2026-12-31 19:23:23 UTC，Hexagon 已公开预印本。许可为 [HEX 1.0](https://hexagonmath.org/licenses/nonexclusive-distrib/1.0/)，分类 math.CV。平台[公开元数据](https://hexagonmath.org/api/v1/works/2612.13498)列出的署名顺序和摘要与定稿一致。此项记录预印本发布，不代表同行评审。
 
@@ -82,6 +82,7 @@ Goldbach describes this result as an alternative sufficient condition for Step 1
 
 ## 版本与更正 · Revision history
 
+- 2026-12-31 · MR-0005-v4 · 存档 Hexagon 正式 PDF。Archived the published PDF of Hexagon v1.
 - 2026-12-31 · MR-0005-v3 · 增加 Hexagon 公开记录、文件摘要和 BibTeX。Added the public Hexagon record, file checks and citation. The paper remains at v1.
 - 2026-12-31 · MR-0005-v2 · 增加贺家乐、余亦寒的论文、源码与摘要。平台记录未变。Added the paper by Jiale He and Yihan Yu with source and checksums. No change to platform credit.
 - 2026-12-31 · MR-0005-v1 · 首次登记。Initial record.

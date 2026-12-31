@@ -1,6 +1,6 @@
 {
   "id": "MR-0005",
-  "version": 3,
+  "version": 4,
   "recorded_on": "2026-12-31",
   "subject": "Langlands Bridges · Faithful evaluation on deep open chambers",
   "contributor": "Jiale He (@ltlittlekk), with OpenAI Codex",
@@ -81,7 +81,8 @@
       "license": "HEX 1.0",
       "pdf": {
         "bytes": 381562,
-        "sha256": "9199303b3bb428b4c21485d273abee5b2af528ddcc23186a41982173dc2fe1ad"
+        "sha256": "9199303b3bb428b4c21485d273abee5b2af528ddcc23186a41982173dc2fe1ad",
+        "path": "paper/2612.13498v1.pdf"
       },
       "source_file": {
         "bytes": 20243,
