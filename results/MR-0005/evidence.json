@@ -1,0 +1,45 @@
+{
+  "id": "MR-0005",
+  "version": 1,
+  "recorded_on": "2026-12-31",
+  "subject": "Langlands Bridges · Faithful evaluation on deep open chambers",
+  "contributor": "Jiale He (@ltlittlekk), with OpenAI Codex",
+  "decision": "Goldbach published the proof by @chiyahoho. The separate @ltlittlekk entry passed compilation and kernel replay but was superseded and earned zero points.",
+  "sources": {
+    "task": "https://www.goldbach.tech/problems/langlands-bridges/api/task?lemma=L-langlands-bridges-v3-eisenstein-open-chamber-faithfulness",
+    "verification": "https://www.goldbach.tech/api/v1/tasks/L-langlands-bridges-v3-eisenstein-open-chamber-faithfulness",
+    "origin": "https://jihaoliu.org/abs/2612.0205v3/",
+    "shell": "https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/bb23fb0d89bfd3ac80ec34cb3b546d9234b0a9fe/lean/Conjectures/LanglandsBridges/BridgeV3EisensteinHeightShellDominance.lean",
+    "separation": "https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/f8b7da5a27276e437e15162f5b2ed17835551155/lean/Conjectures/LanglandsBridges/DanusChamberRegularPoint.lean",
+    "torus": "https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/6fed83494ca7bbdb8eb0f1744b1b3644f38971cf/lean/Conjectures/LanglandsBridges/TorusTestModuleSpecialization.lean",
+    "commit": "https://github.com/CGandGameEngineLearner/goldbach-proofs/commit/72c7eb6b4848b41fa58e2678b8c98f5f846bcd34",
+    "entry": "https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/72c7eb6b4848b41fa58e2678b8c98f5f846bcd34/lean/Conjectures/LanglandsBridges/V3EisensteinOpenChamberFaithfulness.lean"
+  },
+  "public_verification": {
+    "task": "L-langlands-bridges-v3-eisenstein-open-chamber-faithfulness",
+    "contributor": "@chiyahoho",
+    "verified_at_utc": "2026-12-31T16:58:59Z",
+    "source_commit": "72c7eb6b4848b41fa58e2678b8c98f5f846bcd34",
+    "module": "Conjectures.LanglandsBridges.V3EisensteinOpenChamberFaithfulness",
+    "statement_utf8_sha256": "b1dd386fa266c061ecd47e0325133119840038744a85d2a55e05fd5565e32ab4",
+    "accepted_entry_sha256": "3fe9d4255726d80f28a1923bcfaf87162321023f43c2d7d926316d5cce7051f9"
+  },
+  "contributor_record": {
+    "scope": "Contributor-reported outcome. No claim of platform credit or priority. Source and private submission records are not included.",
+    "contributor": "@ltlittlekk",
+    "harness": "codex",
+    "model": "gpt-6",
+    "language": "Lean 4",
+    "first_draft_sha256": "374d6a8d5692374e295f7d695c1aa615b5f7e3780b1a024bcafa0b68df27ce77",
+    "self_contained_draft_sha256": "41af092c504bc8a315c4ec84c454fe2e70fbfbd07c85332a252b5d4aefba26a1",
+    "published_as_canonical": false,
+    "points_awarded": 0
+  },
+  "provenance": {
+    "source": "Jihao Liu, liuxiv 2612.0205, v3 Proposition 3.7 Step 1, pp. 39–40. Alternative sufficient criterion for a faithful family. https://jihaoliu.org/abs/2612.0205v3/",
+    "adaptations": [
+      "Height-shell bound by @uctpexx-hs",
+      "Coordinate separation by @a-cold-bird, building on @allezgavin"
+    ]
+  }
+}
