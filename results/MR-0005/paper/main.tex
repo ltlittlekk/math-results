@@ -1,0 +1,412 @@
+\documentclass[11pt,reqno]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,mathtools,amssymb,microtype}
+\usepackage[letterpaper,textwidth=6.12in,textheight=8.85in,centering,headheight=14pt,headsep=17pt]{geometry}
+\usepackage{xcolor}
+\definecolor{ink}{RGB}{22,71,102}
+\usepackage[colorlinks=true,linkcolor=ink,citecolor=ink,urlcolor=ink,pdfencoding=auto]{hyperref}
+\hypersetup{pdftitle={Zero-free rays and faithful sampling for height-filtered Laurent series},pdfauthor={Jiale He and Yihan Yu}}
+\newtheorem{thm}{Theorem}[section]
+\newtheorem{prop}[thm]{Proposition}
+\newtheorem{cor}[thm]{Corollary}
+\newtheorem{lem}[thm]{Lemma}
+\theoremstyle{definition}
+\newtheorem{ex}[thm]{Example}
+\numberwithin{equation}{section}
+\newcommand{\C}{\mathbb C}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\R}{\mathbb R}
+\newcommand{\T}{\mathbb T}
+\newcommand{\A}{\mathcal A}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\abs}[1]{\lvert#1\rvert}
+\newcommand{\norm}[1]{\lVert#1\rVert}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\ee}{\mathrm e}
+\newcommand{\ii}{\mathrm i}
+\newcommand{\tor}{\mathrm{tor}}
+\newcommand{\link}[2]{\href{#1}{#2}}
+\allowdisplaybreaks[1]
+\raggedbottom
+\setlength{\emergencystretch}{1em}
+\title[Zero-free rays and faithful sampling]{Zero-free rays and faithful sampling\\ for height-filtered Laurent series}
+\author{Jiale He}
+\author{Yihan Yu}
+\subjclass[2020]{Primary 32A05, 30B50}
+\keywords{Laurent series, Dirichlet series, torus, nonvanishing, Fourier interpolation}
+\date{}
+\begin{document}
+\begin{abstract}
+Consider a countable family of Laurent series on a complex torus. Suppose the number of terms and the coefficients grow at most exponentially with height, the exponents grow at most linearly, and their weights in a common direction are bounded below by the height up to an additive constant. We give an explicit common half-line of absolute convergence. If each series has a nonzero coefficient after equal exponents are collected, almost every choice of phases avoids all zeros at every real depth in that half-line, even after all torsion rotations. The key step is to average imaginary translations of a one-variable holomorphic function. A single choice of phases then gives exact recovery of Laurent polynomials from weighted values on grids of minimal cardinality. For each fixed series and grid, the normalized inverse is uniformly bounded on every closed subray. We also give an effective bound for a prescribed finite grid and recover an open-chamber criterion from the Goldbach formalization project.
+\end{abstract}
+\maketitle
+
+\section{The choice of evaluation points}\label{sec:main}
+If $F$ is holomorphic and nonzero somewhere on an open subset of a complex torus,
+the values of $pF$ there determine a Laurent polynomial $p$. Indeed, $F$ stays
+nonzero on a smaller open set, and a nonzero polynomial cannot vanish on an
+open set. What if the evaluation points must move along prescribed rays, the
+same rays must serve many possible multipliers $F$, and one wants to recover
+$p$ at \emph{every} depth?
+
+For example, take $F(x_1,x_2)=(x_2-1)/(1-x_1)$ and move the first
+coordinate towards zero. The positive ray $(\ee^{-t},1)$ misses all information
+about $p$. Changing the second coordinate to a phase of infinite order fixes
+this example even if we multiply both coordinates by arbitrary roots of unity.
+We prove an almost-everywhere version of this observation for an entire
+countable family. The main point is to use a single exceptional set of measure zero
+for a continuum of depths.
+
+\subsection*{Data}
+Write $x^m=\prod_{j=1}^n x_j^{m_j}$ for $x\in(\C^\times)^n$ and
+$m\in\Z^n$. Products of vectors and exponentials of vectors are coordinatewise.
+Fix $u\in\R^n$ and put $w(m)=u\cdot m$. For $g$ in an arbitrary set $G$, let
+\[
+ F_g(x)=\sum_{i\in I_g} c_{gi}\,x^{m_{gi}},\qquad
+ h_{gi}\in\Z_{\ge0},\quad m_{gi}\in\Z^n,\quad c_{gi}\in\C .
+\]
+Assume $q\ge1$ and $B,L\ge0$ are common constants. Allow finite nonnegative
+$C_g,A_g,D_g$ to depend on $g$. At each height $k\ge0$ assume
+\begin{equation}\label{eq:data}
+\begin{aligned}
+ \#\{i:h_{gi}=k\}&\le C_g q^k, & |c_{gi}|&\le A_g B^k,\\
+ \norm{m_{gi}}_1&\le D_g+Lk, & w(m_{gi})&\ge k-D_g .
+\end{aligned}
+\end{equation}
+The last three bounds apply at height $k$, with $0^0=1$.
+Only finitely many indices have weight at most any given real number,
+since their heights are bounded.
+\par\noindent
+Collecting the finitely many contributions to each exponent, we write
+\[
+ a_g(m)=\sum_{i:m_{gi}=m}c_{gi},\qquad S_g=\{m:a_g(m)\ne0\}.
+\]
+For $S_g\ne\varnothing$, its least weight and initial Laurent polynomial are
+\begin{equation}\label{eq:lead}
+ \lambda_g=\min_{m\in S_g}w(m),\qquad
+ P_g(y)=\sum_{\substack{m\in S_g\\w(m)=\lambda_g}}a_g(m)y^m .
+\end{equation}
+Finiteness gives the minimum and $P_g\ne0$ even for irrational $u$. Define
+\[
+ \A=\{y\in(\C^\times)^n:|\log |y_j||<1\text{ for all }j\},\qquad
+ \Omega_t=\ee^{-tu}\A,\qquad
+ \tau=\log\max\{1,qB\ee^L\}.
+\]
+Write $\T=\{z:|z|=1\}$ and let $\T^n_{\tor}$ consist of the vectors of
+roots of unity. All almost-everywhere statements use normalized Haar measure.
+
+\begin{thm}\label{thm:ray}
+For every real $t>\tau$, each series $F_g$ converges absolutely and uniformly on
+$\overline{\Omega_t}$. Fix any vector $r\in\A$ of positive radii and any
+countable $G_*\subseteq G$ with $S_g\ne\varnothing$ for $g\in G_*$.
+For almost every $\omega\in\T^n$,
+\begin{equation}\label{eq:all}
+ F_g(\ee^{-tu}r\omega\zeta)\ne0
+ \quad\text{for all }g\in G_*,\quad \zeta\in\T^n_{\tor},\quad t>\tau .
+\end{equation}
+For the same $\omega$, every $T>\tau$, every $g\in G_*$ and every
+finite nonempty $E\subset\T^n_{\tor}$ satisfy
+\begin{equation}\label{eq:lower}
+ 0<\inf_{\substack{t\ge T\\\zeta\in E}}
+   \ee^{\lambda_g t}|F_g(\ee^{-tu}r\omega\zeta)|
+ \le\sup_{\substack{t\ge T\\\zeta\in E}}
+   \ee^{\lambda_g t}|F_g(\ee^{-tu}r\omega\zeta)|<\infty .
+\end{equation}
+\end{thm}
+
+The common threshold concerns convergence. The bounds in \eqref{eq:lower}
+can depend on $g,E,T,r,\omega$. For $n=0$ the torus is a point and all
+heights are bounded, so the assertion reduces to a nonzero finite sum.
+We take $n\ge1$ below.
+
+\subsection*{Context}
+Our starting point is the open-chamber problem \cite{task} motivated by
+Step~1 of Proposition~3.7 in Liu's manuscript \cite{liu}. Section~\ref{sec:bridge}
+states precisely what that problem supplies. For background on general
+Dirichlet series and their interpretation on compact groups see
+Hardy and Riesz \cite{hr} and Defant and Schoolmann \cite{ds}.
+Here the parameter $s$ enters through $\ee^{-s w(m)}$. An imaginary
+translation of $s$ therefore rotates the torus. We use this identity to
+exclude zeros on whole real rays. We then apply ordinary finite Fourier
+inversion to a box of frequencies. For sparse frequency sets, see K\"ammerer~\cite{kam}.
+
+\section{A half-plane and a rotation argument}\label{sec:proof}
+Put $\rho(t)=qB\ee^{L-t}$. For $S_g\ne\varnothing$ choose $0<\gamma_g\le1$
+so that every weight in $S_g$ above $\lambda_g$ is at least
+$\lambda_g+\gamma_g$. One can take the minimum of $1$ and all positive
+differences $w(m)-\lambda_g$ up to $1$ in $S_g$. This is a finite test
+once the leading weight is known.
+
+\begin{lem}\label{lem:bound}
+For $\Re s=t>\tau$ and $y\in\overline\A$ one has
+\begin{equation}\label{eq:maj}
+ \sum_{i\in I_g}|c_{gi}(\ee^{-su}y)^{m_{gi}}|
+ \le M_g(t):=\frac{C_gA_g\ee^{(1+t)D_g}}{1-\rho(t)} .
+\end{equation}
+The sum defining $F_g(\ee^{-su}y)$ is continuous in $(s,y)$ there and
+holomorphic in $s$ for fixed $y$. For $S_g\ne\varnothing$ and $t\ge T>\tau$,
+\begin{equation}\label{eq:tail}
+ \left|\ee^{\lambda_g s} F_g(\ee^{-su}y)-P_g(y)\right|
+ \le K_g(T)\ee^{-\gamma_g(t-T)},\qquad
+ K_g(T)=\ee^{\lambda_g T}M_g(T).
+\end{equation}
+\end{lem}
+
+\begin{proof}
+For a term of height $k$ with exponent $m$,
+\[
+ |(\ee^{-su}y)^m|
+ =\exp\left(\sum_j m_j\log|y_j|-tw(m)\right)
+ \le\ee^{D_g+Lk-t(k-D_g)}.
+\]
+The entire shell is bounded by $C_gA_g\ee^{(1+t)D_g}\rho(t)^k$.
+Since $\rho(t)<1$, summation gives \eqref{eq:maj}. On every strip
+$T\le\Re s\le T'$ with $\tau<T\le T'<\infty$, bound the prefactor at
+$T'$ and the ratio at $T$. Normal convergence gives the asserted
+regularity. Absolute convergence permits collection of equal exponents.
+After removing the terms of weight $\lambda_g$, the remaining summands
+in the normalized series have moduli
+\[
+ |a_g(m)y^m|\ee^{-T(w(m)-\lambda_g)}
+                  \ee^{-(t-T)(w(m)-\lambda_g)} .
+\]
+The last factor is at most $\ee^{-\gamma_g(t-T)}$. The sum of the
+preceding factors is bounded by $\ee^{\lambda_g T}M_g(T)$, even when
+some original terms cancel.
+\end{proof}
+
+\begin{lem}\label{lem:avoid}
+Let $H(s,\omega)$ be continuous on $\{\Re s>\tau\}\times\T^n$ and
+holomorphic in $s$. Suppose that for almost every $\omega$ the function
+$H(\,\cdot\,,\omega)$ is not identically zero. Assume also that
+\[
+ H(t+\ii v,\omega)=H(t,\ee^{-\ii vu}\omega)
+ \qquad(t>\tau,\ v\in\R).
+\]
+Then for almost every $\omega$, $H(t,\omega)$ has no zero on the real
+interval $(\tau,\infty)$.
+\end{lem}
+
+\begin{proof}
+Fix a compact interval $J\subset(\tau,\infty)$. The set
+$Z_J=\{\omega:\min_{t\in J}|H(t,\omega)|=0\}$ is closed by continuity
+and compactness. For almost every $\omega$ only finitely many zeros of
+$H(\,\cdot\,,\omega)$ lie in the compact rectangle $J+\ii[0,1]$.
+Consequently $\ee^{-\ii vu}\omega$ belongs to $Z_J$ for only finitely
+many $v\in[0,1]$. Haar invariance and Fubini's theorem give
+\[
+ \mu(Z_J)=\int_{\T^n}\int_0^1
+   \mathbf 1_{Z_J}(\ee^{-\ii vu}\omega)\,\dd v\,\dd\mu(\omega)=0 .
+\]
+Exhaust $(\tau,\infty)$ by countably many compact intervals.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:ray}]
+The first assertion follows from the geometric majorant in
+Lemma~\ref{lem:bound}. Fix $g\in G_*$. The Laurent polynomial $P_g(r\omega)$
+is nonzero almost everywhere in $\omega$. Indeed, in one variable clearing
+negative powers gives a nonzero polynomial with finitely many roots.
+In more variables, choose a nonzero coefficient in the last variable.
+By induction it is nonzero for almost every choice of the other phases.
+Apply the one-variable assertion and Fubini's theorem.
+
+Take $H(s,\omega)=F_g(\ee^{-su}r\omega)$. By \eqref{eq:tail} its
+normalized limit as $s\to+\infty$ along the real axis is $P_g(r\omega)$.
+Thus almost every slice is nontrivial. The translation identity follows
+term by term, so Lemma~\ref{lem:avoid} applies. Intersect the resulting
+full-measure set with $\{P_g(r\omega)\ne0\}$ and take all its translates
+by $\T^n_{\tor}$. Intersecting these sets for all $g\in G_*$ still leaves
+full measure, since both index sets are countable. This proves \eqref{eq:all}.
+
+For each such phase and each pair $g,\zeta$, the normalized modulus in
+\eqref{eq:lower} is positive and continuous on $[T,\infty)$ and has a
+strictly positive finite limit at infinity. Compactness on a bounded
+initial segment and finiteness of $E$ finish the proof.
+\end{proof}
+
+\section{Recovery on a minimal grid}\label{sec:grid}
+Let $d\ge0$ be an integer, $N=2d+1$, $\Lambda_d=[-d,d]^n\cap\Z^n$ and
+$E_N=\{\zeta\in\T^n:\zeta_j^N=1\text{ for each }j\}$. Fix the radii and
+\emph{one} phase vector from Theorem~\ref{thm:ray}, independently of $d,g,t$.
+Take $g\in G_*$ and put $b_t=\ee^{-tu}r\omega$. Assume that the multiplier
+values $F_g(b_t\zeta)$ are known.
+
+\begin{cor}\label{cor:recover}
+For $p(x)=\sum_{m\in\Lambda_d}p_m x^m$, the $N^n$ weighted samples
+$Y_\zeta=p(b_t\zeta)F_g(b_t\zeta)$ recover the coefficients by
+\begin{equation}\label{eq:dft}
+ p_m b_t^m=\frac1{N^n}\sum_{\zeta\in E_N}
+      \frac{Y_\zeta}{F_g(b_t\zeta)}\,\zeta^{-m}\qquad(t>\tau).
+\end{equation}
+At fixed $t,g$, no smaller set of point evaluations suffices for all
+such $p$. If $\alpha$ and $\beta$ are the lower and upper bounds in
+\eqref{eq:lower} for $E_N$, then for every $t\ge T$,
+\begin{equation}\label{eq:cond}
+ \alpha^2\sum_{m\in\Lambda_d}|p_m b_t^m|^2
+ \le \frac1{N^n}\sum_{\zeta\in E_N}|\ee^{\lambda_g t}Y_\zeta|^2
+ \le \beta^2\sum_{m\in\Lambda_d}|p_m b_t^m|^2 .
+\end{equation}
+\end{cor}
+
+\begin{proof}
+Theorem~\ref{thm:ray} permits division at every node. For
+$m,m'\in\Lambda_d$, the average of $\zeta^{m'-m}$ over $E_N$ is $1$
+if $m=m'$ and $0$ otherwise, since each coordinate difference has
+modulus less than $N$. This proves \eqref{eq:dft} and, by expanding
+$|p|^2$, gives $N^{-n}\sum_{\zeta\in E_N}|p(b_t\zeta)|^2
+=\sum_m|p_m b_t^m|^2$. Apply \eqref{eq:lower}. Finally, the polynomial
+space has dimension $N^n$ and each scalar weighted evaluation is linear.
+\end{proof}
+
+In particular an error of root mean square $\epsilon$ in the normalized
+samples gives an error at most $\epsilon/\alpha$ in the Euclidean norm
+of the scaled coefficients. Passing back to $p_m$ costs a further
+$|b_t^m|^{-1}$ in that coordinate, which can grow exponentially in $t$.
+
+\subsection*{A finite certificate}
+Choose $g,r,N,\omega$ so that
+$\delta=\min_{\zeta\in E_N}|P_g(r\omega\zeta)|>0$. By \eqref{eq:tail},
+one can use $\alpha=\delta/2$ in \eqref{eq:cond} for
+\begin{equation}\label{eq:T}
+ t\ge T+\gamma_g^{-1}\max\{0,\log(2K_g(T)/\delta)\}.
+\end{equation}
+Here the lower bound is explicit from the leading data. A suitable phase
+can be found by a finite test: the product
+$Q(z)=\prod_{\zeta\in E_N}P_g(rz\zeta)$ is nonzero in the Laurent
+polynomial ring. If $\supp P_g\subseteq[-M,M]^n$ for an integer $M\ge0$,
+then $\supp Q\subseteq[-MN^n,MN^n]^n$. Fourier inversion on a grid of
+order $2MN^n+1$ in each variable prevents $Q$ from vanishing at all
+its nodes. This finite test presumes exact leading data. It gives a
+certificate on a tail, whereas the almost-everywhere assertion covers
+the full open half-line.
+
+\section{The open-chamber criterion and its scope}\label{sec:bridge}
+
+\begin{prop}[Open-chamber criterion {\cite{task,lean}}]\label{prop:old}
+Assume \eqref{eq:data}. For one $g_0\in G$ assume also that
+$w(m_{g_0i})\ge h_{g_0i}$ for all $i$, every height-zero term has
+weight zero, and $a=\sum_{h_{g_0i}=0}c_{g_0i}\ne0$.
+For every sufficiently large $t$, all the series converge absolutely
+on the nonempty open set $\Omega_t$. There is a nonempty open
+$U_t\subseteq\Omega_t$ on which $F_{g_0}$ never vanishes, and
+\[
+ \forall\,0\ne p\in\C[\Z^n]\quad\exists\,x\in U_t
+       \qquad p(x)F_{g_0}(x)\ne0 .
+\]
+\end{prop}
+
+\begin{proof}
+The leading polynomial of $g_0$ has weight zero and takes the value $a$
+at $\mathbf 1$. Write $H=C_{g_0}A_{g_0}\ee^{D_{g_0}}$.
+In the estimate for a positive shell the stronger weight bound removes
+$\ee^{t D_{g_0}}$, so the total tail on $\overline\A$ has modulus at most
+$H\rho(t)/(1-\rho(t))$. It suffices to take
+\begin{equation}\label{eq:explicit}
+ t>\log\max\left\{1,\ qB\ee^L\left(1+\frac{4H}{|a|}\right)\right\}.
+\end{equation}
+Then the tail has modulus less than $|a|/4$. The fixed open set
+$V=\{y\in\A:|P_{g_0}(y)|>|a|/2\}$ contains $\mathbf 1$.
+Thus $U_t=\ee^{-tu}V$ works, with $|F_{g_0}|>|a|/4$ there.
+Convergence for all $g$ follows from \eqref{eq:maj}.
+
+For $x\in\Omega_t$, the rule $[m]\mapsto x^m$ extends linearly to a
+$\C$-algebra homomorphism because $x^{m+m'}=x^m x^{m'}$.
+A Laurent polynomial vanishing on $U_t$ becomes an ordinary polynomial
+vanishing there after multiplication by a monomial. Applying the
+one-variable polynomial identity successively on an open polydisc
+shows that all its coefficients vanish.
+\end{proof}
+
+\begin{ex}[Cancellation at the center]
+For the introductory example let $u=(1,0)$ and place the two terms
+$x_1^k x_2$ and $-x_1^k$ at height $k$. One can take
+$C=2$, $q=A=B=D=L=1$. The sum of the height-zero coefficients is zero
+but $P(y)=y_2-1$ is nonzero. Theorem~\ref{thm:ray} applies, although
+Proposition~\ref{prop:old} does not. For any fixed phase and unit radii,
+torsion rotations of the second coordinate come arbitrarily close to $1$.
+Hence the positive lower bound in \eqref{eq:lower} cannot in general
+be uniform over all grid sizes.
+\end{ex}
+
+\begin{ex}[Why countability matters]
+Let $n=1$, $u=0$, and take the uncountable family $F_z(x)=x-z$ for
+$z\in\T$, with both terms at height zero. Every series has nonempty
+collected support, and the bounds in \eqref{eq:data} can be the same for
+all $z$. At unit radius each candidate phase $\omega$ is a zero of
+$F_\omega$ at every depth. The common convergence threshold still applies to this family.
+\end{ex}
+
+\subsection*{Relation to the formal statement}
+In \cite[Proposition~3.7, Step~1]{liu}, the parameter of an Eisenstein
+family lies in an algebraic torus. A nonzero regular factor multiplies
+the family in a continuation argument. The Goldbach problem \cite{task}
+isolates a sufficient condition for simultaneous nonvanishing with
+such a factor. Applying the criterion to a particular automorphic family
+would still require coordinates and bounds of the form \eqref{eq:data}
+and a noncancellation argument. We assume no continuation and draw no
+conclusion about global functoriality.
+
+Goldbach's published Lean proof of the qualitative statement in
+Proposition~\ref{prop:old} is by \texttt{@chiyahoho} \cite{lean}.
+A separate submission under \texttt{@ltlittlekk} passed kernel replay
+and was superseded \cite{mr}. It used the height estimate of
+\texttt{@uctpexx-hs} and a separation argument of \texttt{@a-cold-bird}
+building on \texttt{@allezgavin} \cite{community}. These records concern
+the open-chamber statement. The ray theorem, sampling estimates and explicit
+thresholds in this paper are given by mathematical arguments here and have
+no claimed Lean verification.
+
+\subsection*{Use of computational tools}
+OpenAI Codex assisted with the mathematical arguments, the separate Lean~4
+submission, the literature search and the writing of this paper. The text
+was generated primarily by AI. At submission no part of this note had been
+checked and understood by a human.
+
+\begin{thebibliography}{9}
+\bibitem{ds}
+A.~Defant and I.~Schoolmann,
+\emph{Hardy spaces of general Dirichlet series---a survey},
+Banach Center Publ. \textbf{119} (2019), 123--149.
+\link{https://doi.org/10.4064/bc119-6}{doi:10.4064/bc119-6}.
+
+\bibitem{hr}
+G.~H. Hardy and M.~Riesz,
+\emph{The General Theory of Dirichlet's Series},
+Cambridge Tracts in Mathematics and Mathematical Physics, no.~18,
+Cambridge University Press, 1915.
+
+\bibitem{kam}
+L.~K\"ammerer,
+\emph{Constructing spatial discretizations for sparse multivariate
+trigonometric polynomials that allow for a fast discrete Fourier transform},
+\link{https://arxiv.org/abs/1703.07230v2}{arXiv:1703.07230v2} (2017).
+
+\bibitem{liu}
+J.~Liu,
+\emph{Global Langlands reciprocity and functoriality over function fields},
+\link{https://jihaoliu.org/abs/2612.0205v3/}{liuxiv:2612.0205v3} (2026),
+Proposition~3.7, Step~1, pp.~39--40.
+
+\bibitem{task}
+Goldbach, Langlands Bridges,
+\link{https://www.goldbach.tech/api/v1/tasks/L-langlands-bridges-v3-eisenstein-open-chamber-faithfulness}{\emph{V3EisensteinOpenChamberFaithfulness}, formal problem statement} (2026).
+
+\bibitem{lean}
+\texttt{@chiyahoho}, \emph{V3EisensteinOpenChamberFaithfulness}, Lean~4,
+Goldbach Proofs,
+\link{https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/72c7eb6b4848b41fa58e2678b8c98f5f846bcd34/lean/Conjectures/LanglandsBridges/V3EisensteinOpenChamberFaithfulness.lean}{commit \texttt{72c7eb6b}} (2026).
+
+\bibitem{community}
+Goldbach Proofs, Langlands Bridges, Lean~4 sources (2026).\newline
+\texttt{@uctpexx-hs},
+\link{https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/bb23fb0d89bfd3ac80ec34cb3b546d9234b0a9fe/lean/Conjectures/LanglandsBridges/BridgeV3EisensteinHeightShellDominance.lean}{\emph{BridgeV3EisensteinHeightShellDominance}}.\newline
+\texttt{@a-cold-bird},
+\link{https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/f8b7da5a27276e437e15162f5b2ed17835551155/lean/Conjectures/LanglandsBridges/DanusChamberRegularPoint.lean}{\emph{DanusChamberRegularPoint}}.\newline
+\texttt{@allezgavin},
+\link{https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/6fed83494ca7bbdb8eb0f1744b1b3644f38971cf/lean/Conjectures/LanglandsBridges/TorusTestModuleSpecialization.lean}{\emph{TorusTestModuleSpecialization}}.
+
+\bibitem{mr}
+J.~He, \emph{Faithful evaluation on deep open chambers},
+\link{https://github.com/ltlittlekk/math-results/tree/MR-0005-v1/results/MR-0005}{Mathematical results, MR-0005-v1} (2026).
+\end{thebibliography}
+\end{document}

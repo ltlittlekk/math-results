@@ -1,6 +1,6 @@
 {
   "id": "MR-0005",
-  "version": 1,
+  "version": 2,
   "recorded_on": "2026-12-31",
   "subject": "Langlands Bridges · Faithful evaluation on deep open chambers",
   "contributor": "Jiale He (@ltlittlekk), with OpenAI Codex",
@@ -41,5 +41,29 @@
       "Height-shell bound by @uctpexx-hs",
       "Coordinate separation by @a-cold-bird, building on @allezgavin"
     ]
+  },
+  "paper": {
+    "title": "Zero-free rays and faithful sampling for height-filtered Laurent series",
+    "authors": [
+      "Jiale He",
+      "Yihan Yu"
+    ],
+    "version": 1,
+    "archived_on_utc": "2026-12-31",
+    "language": "en",
+    "pages": 5,
+    "source": {
+      "path": "paper/main.tex",
+      "bytes": 20243,
+      "sha256": "cf643356826b05a43d210c4a5a4fc64d8f21e10e621ee818c575af159e81369c"
+    },
+    "pdf": {
+      "path": "paper/He-Yu-Zero-free-rays.pdf",
+      "bytes": 381960,
+      "sha256": "fd67652cb7e3e47429f1a432d09e024d56d394dc1cbecbf681192ff34c7ff634"
+    },
+    "check_scope": "Theorem 1.1, Corollary 3.1 and the explicit bounds are analytic proofs. Only the qualitative open-chamber statement of Proposition 4.1 corresponds to the Goldbach task.",
+    "provenance": "Primarily AI-generated text. No part had been checked and understood by a human at the time of preparation.",
+    "rights": "Copyright retained by the authors."
   }
 }

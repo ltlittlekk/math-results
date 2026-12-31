@@ -1,6 +1,6 @@
 # MR-0005 · 深开域上的忠实求值 / Faithful evaluation on deep open chambers
 
-[成果目录 · Register](../../README.md) · [核验数据 · Evidence](evidence.json) · MR-0005-v1
+[成果目录 · Register](../../README.md) · [核验数据 · Evidence](evidence.json) · MR-0005-v2 · [初版记录 / Original entry](https://github.com/ltlittlekk/math-results/tree/MR-0005-v1/results/MR-0005)
 
 ## 成果声明
 
@@ -28,6 +28,30 @@ The open subset is fixed before choosing $p$.
 
 The bound on each summand has geometric rate $B\exp(L-t)$, so $qB\exp(L-t)<1$ controls the sum over positive heights. For $g_0$ the stronger weight inequality makes the prefactor independent of $t$. Near $x_j=\exp(-tu_j)$, the contribution from height zero stays bounded away from zero. The tail can therefore be made smaller than that contribution throughout a suitable open neighborhood.
 
+## 论文 · Research note
+
+**[Zero-free rays and faithful sampling for height-filtered Laurent series](paper/He-Yu-Zero-free-rays.pdf)**
+
+**Jiale He（贺家乐） · Yihan Yu（余亦寒）**
+
+[PDF · 5 页](paper/He-Yu-Zero-free-rays.pdf) · [TeX](paper/main.tex) · [文件摘要 / Checksums](evidence.json)
+
+在上述高度界下，先合并相同指数的系数。对任意可数族，只要每个级数都留下非零项，固定一组允许的半径后，几乎每组相位都能使所有级数在整条收敛半射线上同时非零。即使把各相位分别乘以任意单位根，结论仍成立。这里的深度满足 $t>\log\max\{1,qBe^L\}$。相位独立于深度、级数和网格阶数。
+
+已知乘子的取值时，指数落在 $[-d,d]^n$ 内的 Laurent 多项式恰好需要 $(2d+1)^n$ 个加权标量样本即可恢复。稳定性估计针对缩放后的系数，常数允许依赖乘子、网格和半射线起点。论文给出零层系数和为零但结论仍成立的例子，也给出不可数族的反例。
+
+For any fixed admissible radii, almost every phase vector works for all depths above the displayed threshold, every torsion rotation and every member of a countable family with nonempty support after cancellation. One phase vector therefore yields exact recovery on grids of minimal cardinality. The stability estimate uses scaled coefficients and a fixed multiplier and grid.
+
+**核验范围 / Scope.** 双作者署名属于本文。Goldbach 题面对应命题 4.1 的定性结论。定理 1.1、推论 3.1 与显式界是本文的手证，未经 Lean 核验。本文主要由 AI 生成，制稿时尚无人核读并理解。原平台的收录归属与计分不变。
+
+The byline applies to the paper. Goldbach's published proof covers the qualitative statement of Proposition 4.1. The ray theorem, sampling corollary and explicit estimates have no claimed Lean verification. The text is primarily AI-generated. No part had been checked and understood by a human at preparation. The platform attribution and scoring remain unchanged.
+
+**复现 / Build.** 在 `paper/` 目录用 pdfLaTeX 编译两遍。Run the following command twice in `paper/`.
+
+```sh
+pdflatex -no-shell-escape -halt-on-error main.tex
+```
+
 ## 核验路径 · Verification
 
 | 时间 · UTC | 事件 · Event |
@@ -52,4 +76,5 @@ Goldbach describes this result as an alternative sufficient condition for Step 1
 
 ## 版本与更正 · Revision history
 
+- 2026-12-31 · MR-0005-v2 · 增加贺家乐、余亦寒的论文、源码与摘要。平台记录未变。Added the paper by Jiale He and Yihan Yu with source and checksums. No change to platform credit.
 - 2026-12-31 · MR-0005-v1 · 首次登记。Initial record.
