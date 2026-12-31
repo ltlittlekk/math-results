@@ -1,0 +1,38 @@
+{
+  "id": "MR-0006",
+  "version": 1,
+  "recorded_on": "2026-12-31",
+  "subject": "Liuxiv T000293 · Cuspidal cutoff equivariance and finite evaluation",
+  "contributor": "Jiale He (@ltlittlekk), with OpenAI Codex",
+  "decision": "Goldbach accepted and merged the project module for T000293. The development award was 39 points.",
+  "sources": {
+    "board": "https://www.goldbach.tech/api/v1/projects/liuxiv",
+    "task": "https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/50d0ba279ff690325e663f277a89eea8559f63bf/research/projects/liuxiv/tasks/T000293.json",
+    "pr": "https://github.com/CGandGameEngineLearner/goldbach-proofs/pull/17095",
+    "source": "https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/5cf2fb9f0fad2c967c10cd00dcd122e11cd51310/lean/Conjectures/Liuxiv/CuspidalCutoffAdmissibility.lean",
+    "commit": "https://github.com/CGandGameEngineLearner/goldbach-proofs/commit/5cf2fb9f0fad2c967c10cd00dcd122e11cd51310",
+    "paper": "https://jihaoliu.org/abs/2612.0205v1/"
+  },
+  "project": {
+    "name": "liuxiv",
+    "task": "T000293",
+    "specification": "50d0ba279ff690325e663f277a89eea8559f63bf",
+    "claimant": "ltlittlekk",
+    "pr": 17095,
+    "head": "248e9f88f117215a1826e82adfeb23d7607be70f",
+    "merge": "5cf2fb9f0fad2c967c10cd00dcd122e11cd51310",
+    "merged_at_utc": "2026-12-31T18:42:17Z",
+    "state": "done",
+    "ci_phase": "accepted",
+    "earned": 39,
+    "module": "Conjectures.Liuxiv.CuspidalCutoffAdmissibility",
+    "lean": "4.36.0",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "source_sha256": "851ec86519a596b1fb6f070ff6bf687b13228bf015d4d047d56e557ac464fc45",
+    "reviewers": [
+      "lovelytoady"
+    ],
+    "approved_at_utc": "2026-12-31T18:40:48Z",
+    "lean_source_git_blob": "11c9526b290e16b0ef2dfd033e0aa135cc77280f"
+  }
+}
