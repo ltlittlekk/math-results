@@ -1,6 +1,6 @@
 {
   "id": "MR-0005",
-  "version": 2,
+  "version": 3,
   "recorded_on": "2026-12-31",
   "subject": "Langlands Bridges · Faithful evaluation on deep open chambers",
   "contributor": "Jiale He (@ltlittlekk), with OpenAI Codex",
@@ -13,7 +13,11 @@
     "separation": "https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/f8b7da5a27276e437e15162f5b2ed17835551155/lean/Conjectures/LanglandsBridges/DanusChamberRegularPoint.lean",
     "torus": "https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/6fed83494ca7bbdb8eb0f1744b1b3644f38971cf/lean/Conjectures/LanglandsBridges/TorusTestModuleSpecialization.lean",
     "commit": "https://github.com/CGandGameEngineLearner/goldbach-proofs/commit/72c7eb6b4848b41fa58e2678b8c98f5f846bcd34",
-    "entry": "https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/72c7eb6b4848b41fa58e2678b8c98f5f846bcd34/lean/Conjectures/LanglandsBridges/V3EisensteinOpenChamberFaithfulness.lean"
+    "entry": "https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/72c7eb6b4848b41fa58e2678b8c98f5f846bcd34/lean/Conjectures/LanglandsBridges/V3EisensteinOpenChamberFaithfulness.lean",
+    "hexagon": "https://hexagonmath.org/abs/2612.13498v1",
+    "hexagon_pdf": "https://hexagonmath.org/pdf/2612.13498v1",
+    "hexagon_tex": "https://hexagonmath.org/src/2612.13498v1",
+    "hexagon_api": "https://hexagonmath.org/api/v1/works/2612.13498"
   },
   "public_verification": {
     "task": "L-langlands-bridges-v3-eisenstein-open-chamber-faithfulness",
@@ -64,6 +68,35 @@
     },
     "check_scope": "Theorem 1.1, Corollary 3.1 and the explicit bounds are analytic proofs. Only the qualitative open-chamber statement of Proposition 4.1 corresponds to the Goldbach task.",
     "provenance": "Primarily AI-generated text. No part had been checked and understood by a human at the time of preparation.",
-    "rights": "Copyright retained by the authors."
+    "rights": "Copyright retained by the authors.",
+    "hexagon": {
+      "identifier": "hexagon:2612.13498v1",
+      "status": "published",
+      "published_at_utc": "2026-12-31T19:23:23.873Z",
+      "subject": "math.CV",
+      "msc2020": [
+        "32A05",
+        "30B50"
+      ],
+      "license": "HEX 1.0",
+      "pdf": {
+        "bytes": 381562,
+        "sha256": "9199303b3bb428b4c21485d273abee5b2af528ddcc23186a41982173dc2fe1ad"
+      },
+      "source_file": {
+        "bytes": 20243,
+        "sha256": "cf643356826b05a43d210c4a5a4fc64d8f21e10e621ee818c575af159e81369c"
+      },
+      "submission_zip": {
+        "bytes": 8503,
+        "sha256": "6bfc7286eedd9fd5e1d645dc6a8b0984faf096288e9199c5181bd56bad0db10d"
+      },
+      "public_zip_observation": {
+        "bytes": 20373,
+        "sha256": "288c65b0e11622248462d42042e2ccfe5d61ea33a84e01eab2e10ad8d148968f"
+      },
+      "comparison": "The public download repackages main.tex. Its sole file is identical to the GitHub source. At 144 dpi in grayscale, the only difference from the GitHub PDF is the vertical identifier on page 1.",
+      "citation": "paper/citation.bib"
+    }
   }
 }

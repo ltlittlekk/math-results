@@ -12,7 +12,7 @@ This register documents mathematical results attributed to [@ltlittlekk](https:/
 | [MR-0002](results/MR-0002/README.md) | CP01 · 补偿比 / Compensation ratio | @ltlittlekk 本地 Lean 证明，Goldbach 验收归 @sariabell / Local proof only, platform credit to @sariabell | 2026-12-30 |
 | [MR-0003](results/MR-0003/README.md) | LC10 · 布尔编码分离 / Boolean recoding | Goldbach 整题验收，216 分 / Verified proof, 216 points | 2026-12-30 |
 | [MR-0004](results/MR-0004/README.md) | GW05 · 645 点距离重建 / Distance reconstruction | Goldbach 整题验收，221 分 / Verified proof, 221 points | 2026-12-30 |
-| [MR-0005](results/MR-0005/README.md) | 深开域上的忠实求值 / Faithful evaluation · [He & Yu 论文](results/MR-0005/paper/He-Yu-Zero-free-rays.pdf) | Goldbach 收录 @chiyahoho，我方重放通过，0 分。论文加强为手证 / Published proof by @chiyahoho, separate replay passed, 0 points. Analytic extensions in the note | 2026-12-31 |
+| [MR-0005](results/MR-0005/README.md) | 深开域上的忠实求值 / Faithful evaluation · [He & Yu · Hexagon 2612.13498v1](https://hexagonmath.org/abs/2612.13498v1) | Goldbach 收录 @chiyahoho，我方重放通过，0 分。论文加强为手证 / Published proof by @chiyahoho, separate replay passed, 0 points. Analytic extensions in the note | 2026-12-31 |
 | [MR-0006](results/MR-0006/README.md) | 刘济豪论文 T000293 · 截断投影与有限取值 / Cutoff and finite evaluation | 工程模块通过并合入，39 分 / Accepted project module, 39 points | 2026-12-31 |
 
 **MR-0001**　存在大于 2 的 Pisot 数 $\alpha$ 和相应 Cantor 集中的一点 $\xi$，使 $(\xi\alpha^n)_{n\ge 1}$ 模一均匀分布。

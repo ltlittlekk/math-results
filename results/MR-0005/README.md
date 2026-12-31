@@ -1,6 +1,6 @@
 # MR-0005 · 深开域上的忠实求值 / Faithful evaluation on deep open chambers
 
-[成果目录 · Register](../../README.md) · [核验数据 · Evidence](evidence.json) · MR-0005-v2 · [初版记录 / Original entry](https://github.com/ltlittlekk/math-results/tree/MR-0005-v1/results/MR-0005)
+[成果目录 · Register](../../README.md) · [核验数据 · Evidence](evidence.json) · MR-0005-v3 · [初版记录 / Original entry](https://github.com/ltlittlekk/math-results/tree/MR-0005-v1/results/MR-0005)
 
 ## 成果声明
 
@@ -34,7 +34,13 @@ The bound on each summand has geometric rate $B\exp(L-t)$, so $qB\exp(L-t)<1$ co
 
 **Jiale He（贺家乐） · Yihan Yu（余亦寒）**
 
-[PDF · 5 页](paper/He-Yu-Zero-free-rays.pdf) · [TeX](paper/main.tex) · [文件摘要 / Checksums](evidence.json)
+[Hexagon 2612.13498v1](https://hexagonmath.org/abs/2612.13498v1) · [正式 PDF](https://hexagonmath.org/pdf/2612.13498v1) · [公开源码包](https://hexagonmath.org/src/2612.13498v1) · [BibTeX](paper/citation.bib)
+
+2026-12-31 19:23:23 UTC，Hexagon 已公开预印本。许可为 [HEX 1.0](https://hexagonmath.org/licenses/nonexclusive-distrib/1.0/)，分类 math.CV。平台[公开元数据](https://hexagonmath.org/api/v1/works/2612.13498)列出的署名顺序和摘要与定稿一致。此项记录预印本发布，不代表同行评审。
+
+Hexagon published version 1 on 31 December 2026 (UTC). The public ZIP contains the same TeX file as [the GitHub manuscript](https://github.com/ltlittlekk/math-results/tree/MR-0005-v2/results/MR-0005/paper). The two PDFs render identically at 144 dpi in grayscale except for the identifier added to the first page. This publication is a preprint.
+
+[GitHub PDF · 5 页](paper/He-Yu-Zero-free-rays.pdf) · [TeX](paper/main.tex) · [文件摘要 / Checksums](evidence.json)
 
 在上述高度界下，先合并相同指数的系数。对任意可数族，只要每个级数都留下非零项，固定一组允许的半径后，几乎每组相位都能使所有级数在整条收敛半射线上同时非零。即使把各相位分别乘以任意单位根，结论仍成立。这里的深度满足 $t>\log\max\{1,qBe^L\}$。相位独立于深度、级数和网格阶数。
 
@@ -76,5 +82,6 @@ Goldbach describes this result as an alternative sufficient condition for Step 1
 
 ## 版本与更正 · Revision history
 
+- 2026-12-31 · MR-0005-v3 · 增加 Hexagon 公开记录、文件摘要和 BibTeX。Added the public Hexagon record, file checks and citation. The paper remains at v1.
 - 2026-12-31 · MR-0005-v2 · 增加贺家乐、余亦寒的论文、源码与摘要。平台记录未变。Added the paper by Jiale He and Yihan Yu with source and checksums. No change to platform credit.
 - 2026-12-31 · MR-0005-v1 · 首次登记。Initial record.
